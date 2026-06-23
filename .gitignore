@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+conda-meta/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Geospatial / raster outputs
+*.tif
+*.tiff
+*.vrt
+*.img
+*.bil
+*.bsq
+*.hdr
+*.aux.xml
+*.nc
+*.h5
+*.kmz
+*.kml
+
+# Compressed archives
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Temporary folders
+tmp/
+temp/
+output/
+outputs/
+cache/
+build/
+
+# Sensitive files
+usgs_credentials.csv
+credentials.csv
+*credentials*.csv
